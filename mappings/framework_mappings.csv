@@ -1,0 +1,40 @@
+control_id;framework_name;framework_version;requirement_ref;justification
+IAM-001;ISO/IEC 27001;2022;Annexe A - 8.5;Secure authentication supports protection of sensitive accounts
+IAM-001;NIS2;2022;Article 21(2)(j);The provision addresses the use of multi-factor authentication
+IAM-001;NIST CSF;2.0;PR.AA;The category covers identity management authentication and access control
+IAM-001;ANSSI ;2017;Authentification multifacteur;The recommendation supports stronger authentication for sensitive access
+IAM-002;ISO/IEC 27001;2022;Annexe A - 5.16;Identity management covers the lifecycle of identities
+IAM-002;NIST CSF;2.0;PR.AA;Identity and access management supports controlled user lifecycle
+ACC-001;ISO/IEC 27001;2022;Annexe A - 8.2;Privileged access rights should be restricted and managed
+ACC-001;NIS2;2022;Article 21(2)(i);Access control and asset management are part of cybersecurity risk management
+ACC-001;NIST CSF;2.0;PR.AA;Access permissions and privileged identities fall within identity and access control
+ACC-002;ISO/IEC 27001;2022;Annexe A - 5.18;Access rights should be provisioned reviewed changed and removed
+ACC-002;NIST CSF;2.0;PR.AA;Access permissions should be managed and reviewed
+NET-001;ISO/IEC 27001;2022;Annexe A - 8.22;Network segregation supports separation of network services
+NET-001;NIST CSF;2.0;PR.IR;Network resilience and protection support infrastructure security
+NET-002;ISO/IEC 27001;2022;Annexe A - 8.20;Networks and network devices should be secured
+NET-002;NIST CSF;2.0;PR.IR;Network infrastructure protection includes secure network configurations
+DAT-001;ISO/IEC 27001;2022;Annexe A - 8.24;Use of cryptography supports protection of information
+DAT-001;NIS2;2022;Article 21(2)(h);The provision addresses policies and procedures regarding cryptography and encryption
+DAT-001;NIST CSF;2.0;PR.DS;Data security includes protection of data at rest and in transit
+DAT-002;ISO/IEC 27001;2022;Annexe A - 5.12;Information classification supports appropriate information protection
+DAT-002;NIST CSF;2.0;PR.DS;Data security practices depend on understanding information sensitivity
+VUL-001;ISO/IEC 27001;2022;Annexe A - 8.8;Technical vulnerabilities should be identified and managed
+VUL-001;NIS2;2022;Article 21(2)(e);The provision addresses vulnerability handling and disclosure
+VUL-001;NIST CSF;2.0;ID.RA;Risk assessment includes identifying and assessing vulnerabilities
+VUL-002;ISO/IEC 27001;2022;Annexe A - 8.8;Remediation of technical vulnerabilities includes applying relevant security updates
+VUL-002;NIST CSF;2.0;PR.PS;Platform security includes maintaining and managing systems securely
+INC-001;ISO/IEC 27001;2022;Annexe A - 5.24;Preparation and planning for information security incident management
+INC-001;NIS2;2022;Article 21(2)(b);The provision addresses incident handling
+INC-001;NIST CSF;2.0;RS.MA;Incident management supports response coordination and execution
+BCP-001;ISO/IEC 27001;2022;Annexe A - 8.13;Information backup supports availability and recovery
+BCP-001;NIS2;2022;Article 21(2)(c);Business continuity and backup management are included in the provision
+BCP-001;NIST CSF;2.0;RC.RP;Recovery planning supports restoration after an incident
+LOG-001;ISO/IEC 27001;2022;Annexe A - 8.15;Logging supports recording and review of relevant events
+LOG-001;NIST CSF;2.0;DE.CM;Continuous monitoring supports detection of potentially adverse events
+GOV-001;ISO/IEC 27001;2022;Annexe A - 5.1;Policies for information security support governance
+GOV-001;NIS2;2022;Article 21(2)(a);The provision addresses risk analysis and information system security policies
+GOV-001;NIST CSF;2.0;GV.PO;Organizational cybersecurity policies support governance
+SUP-001;ISO/IEC 27001;2022;Annexe A - 5.19;Information security in supplier relationships addresses supplier risks
+SUP-001;NIS2;2022;Article 21(2)(d);The provision addresses supply chain security
+SUP-001;NIST CSF;2.0;GV.SC;Cybersecurity supply chain risk management covers supplier-related risks

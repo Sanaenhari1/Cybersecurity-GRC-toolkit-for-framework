@@ -1,0 +1,16 @@
+control_id;title;domain;description;objective;recommendation
+IAM-001;Multi-Factor Authentication;IAM;Require multiple authentication factors for sensitive accounts;Reduce account compromise risks;Enable MFA for privileged and sensitive accounts
+IAM-002;User Account Lifecycle Management;IAM;Manage account creation modification and deletion;Prevent unauthorized access from obsolete accounts;Define account provisioning and deprovisioning procedures
+ACC-001;Privileged Access Management;ACC;Control and monitor privileged accounts;Limit misuse of administrative privileges;Restrict administrator rights and monitor privileged activities
+ACC-002;Access Review;ACC;Periodically review user access rights;Ensure users retain only necessary permissions;Perform periodic access reviews and document approvals
+NET-001;Network Segmentation;NET;Separate networks according to their security requirements;Limit lateral movement and unauthorized network access;Segment critical systems and restrict inter-zone traffic
+NET-002;Firewall Configuration;NET;Manage firewall rules and configurations;Prevent unauthorized network communications;Review firewall rules and remove unnecessary permissions
+DAT-001;Data Encryption;DAT;Protect sensitive information through encryption;Preserve data confidentiality;Encrypt sensitive data at rest and in transit
+DAT-002;Data Classification;DAT;Classify information according to sensitivity;Apply appropriate protection measures;Define classification levels and handling rules
+VUL-001;Vulnerability Management;VUL;Identify and assess technical vulnerabilities;Reduce exposure to known vulnerabilities;Perform regular vulnerability scans and track findings
+VUL-002;Security Patching;VUL;Apply security updates to systems and applications;Reduce exploitation of known vulnerabilities;Define a patch management process and remediation deadlines
+INC-001;Incident Response Procedure;INC;Define procedures for detecting reporting and handling incidents;Improve incident response and reduce impact;Document roles escalation procedures and response steps
+BCP-001;Backup and Recovery;BCP;Maintain backups and test restoration capabilities;Ensure data availability after an incident;Perform regular backups and restoration tests
+LOG-001;Security Logging and Monitoring;LOG;Collect and monitor relevant security events;Detect suspicious activities and support investigations;Centralize logs and define monitoring and alerting rules
+GOV-001;Information Security Policy;GOV;Define management-approved information security rules;Establish governance and security responsibilities;Approve communicate and periodically review the security policy
+SUP-001;Third-Party Risk Management;SUP;Assess cybersecurity risks associated with suppliers;Reduce risks introduced by external providers;Evaluate supplier security before and during contractual relationships
