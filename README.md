@@ -1,4 +1,4 @@
-# 🛡️ CyberGRC – Framework Crosswalk & Gap Analysis Toolkit
+# 🛡️ CyberGRC – Frameworks & Gap Analysis Toolkit
 
 **CyberGRC** est un outil de cybersécurité développé en Python pour faciliter la gestion de la conformité (GRC – Governance, Risk and Compliance), l'évaluation des contrôles de sécurité et l'analyse des écarts par rapport à plusieurs référentiels de cybersécurité.
 
